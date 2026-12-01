@@ -3,6 +3,8 @@
 ## Dataset
 Kaggle - Instagram Dataset
 Link: https://www.kaggle.com/datasets/bhanupratapbiswas/instgram
+
+## Full Report
 [ [Read the full report (PDF)](Instagram%20Data%20Analysis%20Report.pdf))
 
 ## Tools Used
