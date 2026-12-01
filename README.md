@@ -3,7 +3,7 @@
 ## Dataset
 Kaggle - Instagram Dataset
 Link: https://www.kaggle.com/datasets/bhanupratapbiswas/instgram
-[Read the full report (PDF)](https://github.com/trisha24-hue/Instagram Data Analysis Report.pdf)
+[ [Read the full report (PDF)](Instagram%20Data%20Analysis%20Report.pdf))
 
 ## Tools Used
 Python, Pandas, NumPy, Matplotlib, Seaborn, WordCloud
